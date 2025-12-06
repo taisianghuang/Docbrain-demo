@@ -1,0 +1,5 @@
+{
+  "name": "DocBrain SaaS",
+  "description": "Frontend for RAG SaaS platform managing chatbots, document ingestion, and AI configuration.",
+  "requestFramePermissions": []
+}
